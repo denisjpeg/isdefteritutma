@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="İş Defteri">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="24" fill="url(#bg)"/>
+  <rect x="28" y="24" width="64" height="72" rx="10" fill="#FFFFFF"/>
+  <rect x="44" y="18" width="32" height="14" rx="5" fill="#EA580C"/>
+  <line x1="40" y1="46" x2="80" y2="46" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+  <line x1="40" y1="62" x2="80" y2="62" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+  <line x1="40" y1="78" x2="64" y2="78" stroke="#EA580C" stroke-width="5" stroke-linecap="round"/>
+</svg>
